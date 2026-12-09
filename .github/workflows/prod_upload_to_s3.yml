@@ -18,6 +18,7 @@ env:
 
 jobs:
   s3-backup:
+    environment: production
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
